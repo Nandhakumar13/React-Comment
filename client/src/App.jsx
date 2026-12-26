@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import './App.css'
+import './App.css';
+import CommentSection from './components/commentSection/commentSection';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -7,6 +8,7 @@ function App() {
   return (
     <>
      <p>React Comment section</p>
+     <CommentSection />
     </>
   )
 }
