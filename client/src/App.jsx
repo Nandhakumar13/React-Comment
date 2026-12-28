@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css';
-import CommentSection from './components/commentSection/commentSection';
+import CommentSection from './components/commentSection/commentSection.jsx';
 
 function App() {
   const [count, setCount] = useState(0)

@@ -3,12 +3,12 @@ import './commentSection.css';
 
 import { comments } from '../../data/comment.js';
 import CommentList from '../commentList/CommentList.jsx';
-import { buildCommentTree } from "../../utils/commentUtils";
+import { buildCommentTree } from "../../utils/commonUtils.js";
 
 
 const CommentSection = () => {
     const nestedComments = buildCommentTree(comments);
-    console.log(comments);
+    console.log("nested comments",nestedComments);
   return (
     <div>
         <CommentList comments={nestedComments} />

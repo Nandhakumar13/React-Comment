@@ -27,3 +27,10 @@ export const buildCommentTree = (comment) => {
     return rootComments;
 
 }
+
+
+export const formatDate = (val) => {
+    if(!val) return "Invalid Date" ;
+    let [year, month, date] = val.split('T')[0].split('-');
+    return `${date}-${month}-${year}`;
+}
