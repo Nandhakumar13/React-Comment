@@ -1,5 +1,5 @@
 import React from 'react';
-import './CommentForm.css';
+import './commentForm.css';
 
 const CommentForm = () => {
   return (

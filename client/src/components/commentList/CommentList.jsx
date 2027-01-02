@@ -6,8 +6,8 @@ const CommentList = ({comments}) => {
   return (
     <div>
         {
-            comments.length && comments.map((data,index) => (
-                <CommentItem data={data}  key={index}/>
+            comments.length > 0 && comments.map((data,index) => (
+                <CommentItem data={data}  key={data.id}/>
             ))
         }
         

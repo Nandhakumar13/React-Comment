@@ -1,7 +1,8 @@
 import React from "react";
-import "./CommentItem.css";
+import "./commentItem.css";
 
-import {formatDate} from "../../utils/commonUtils";
+import { formatDate } from "../../utils/commonUtils";
+import CommentList from "../commentList/CommentList";
 
 const CommentItem = ({ data }) => {
   return (
@@ -13,11 +14,17 @@ const CommentItem = ({ data }) => {
         </div>
         <div>
           <p>{data.text}</p>
+          <div className="like-part">
+            <p>{data.likesCount} likes</p>
+          </div>
         </div>
       </div>
-      <div className="like-part">
-        <p>{data.likesCount}</p>
-      </div>
+      {/* replies part   */}
+      {data?.replies.length > 0  && (
+        <div className="comment-reply">
+            <CommentList comments={data.replies} />
+        </div>
+      )}
     </div>
   );
 };
